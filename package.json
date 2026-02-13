@@ -1,0 +1,39 @@
+{
+    "name": "a11y-scanner",
+    "version": "1.0.0",
+    "description": "Accessibility audit and automated testing for any website",
+    "scripts": {
+        "test": "playwright test tests/a11y/",
+        "test:headed": "playwright test tests/a11y/ --headed",
+        "report": "playwright show-report",
+        "report:generate": "npx ts-node scripts/generate-consolidated-report.ts",
+        "report:serve": "npx serve reports -l 3000",
+        "install:browsers": "npx playwright install chromium",
+        "scan:full": "./scan-urls.sh",
+        "config:setup": "npx ts-node scripts/setup-config.ts"
+    },
+    "keywords": [
+        "accessibility",
+        "a11y",
+        "wcag",
+        "playwright",
+        "axe-core"
+    ],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+        "@playwright/test": "^1.49.1",
+        "@types/archiver": "^7.0.0",
+        "@types/node": "^22.10.1",
+        "archiver": "^7.0.1",
+        "axe-core": "^4.11.0",
+        "npm-run-all": "^4.1.5",
+        "serve": "^14.2.5",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.7.2"
+    },
+    "dependencies": {
+        "@types/inquirer": "^8.2.12",
+        "inquirer": "^8.2.7"
+    }
+}

@@ -1,0 +1,17 @@
+node_modules/
+reports/
+playwright-report/
+test-results/
+dist/
+.DS_Store
+*.log
+.env
+.env.local
+
+# Authentication files (contain sensitive session data)
+auth.json
+auth-*.json
+*.auth.json
+
+# Config backups
+scan-config.backup.json

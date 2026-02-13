@@ -1,0 +1,26 @@
+{
+  "scanConfig": {
+    "wcagLevels": [
+      "A",
+      "AA"
+    ],
+    "tags": [
+      "wcag22a",
+      "wcag22aa"
+    ],
+    "timeout": 30000,
+    "maxScreenshotsPerViolation": 4
+  },
+  "baseUrl": "https://www.roku.com/es-sv/",
+  "auth": {
+    "required": true,
+    "storagePath": "./auth.json"
+  },
+  "urls": [
+    {
+      "name": "Channels",
+      "waitFor": ".Roku-Page-Common-Carousel",
+      "url": "https://channelstore.roku.com/es-sv/browse"
+    }
+  ]
+}
